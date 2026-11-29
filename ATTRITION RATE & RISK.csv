@@ -1,0 +1,16 @@
+Department,JobRole,total_emp,emp_left,emp_stay,attrition_rate,risk_type
+Human Resources,Human Resources,52,12,40,23,Moderate_Risk
+Human Resources,Manager,11,0,11,0,Low_Risk
+Human Resources,null,63,12,51,19,Moderate_Risk
+Research & Development,Healthcare Representative,131,9,122,6,Low_Risk
+Research & Development,Laboratory Technician,259,62,197,23,High_Risk
+Research & Development,Manager,54,3,51,5,Low_Risk
+Research & Development,Manufacturing Director,145,10,135,6,Moderate_Risk
+Research & Development,Research Director,80,2,78,2,Low_Risk
+Research & Development,Research Scientist,292,47,245,16,High_Risk
+Research & Development,null,961,133,828,13,High_Risk
+Sales,Manager,37,2,35,5,Low_Risk
+Sales,Sales Executive,326,57,269,17,High_Risk
+Sales,Sales Representative,83,33,50,39,High_Risk
+Sales,null,446,92,354,20,High_Risk
+null,null,1470,237,1233,16,High_Risk
