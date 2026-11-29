@@ -1,0 +1,5 @@
+OverTime,Gender,total_emp,emp_left,emp_stay,attrition_percentage,churn_rate_vs_no_overtime
+Yes,Male,236,80,156,33.00,3.00
+Yes,Female,180,47,133,26.00,2.00
+No,Female,408,40,368,9.00,0.00
+No,Male,646,70,576,10.00,1.00
