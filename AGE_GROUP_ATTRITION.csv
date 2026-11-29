@@ -1,0 +1,10 @@
+age_group,total_emp,emp_left,emp_stay,attrition_rate,risk_type
+18-22,57,27,30,47,High_Risk
+23-27,153,32,121,20,High_Risk
+28-32,306,70,236,22,High_Risk
+33-37,332,43,289,12,Moderate_Risk
+38-42,243,21,222,8,Low_Risk
+43-47,163,17,146,10,Moderate_Risk
+48-52,110,14,96,12,Moderate_Risk
+53-57,77,8,69,10,Moderate_Risk
+58-62,29,5,24,17,Moderate_Risk
